@@ -1,0 +1,14 @@
+{
+  // The sync server the app and the site use. `database_id` is an identifier, not a secret.
+  "name": "ofogh-sync",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": {
+    // How many sync codes can exist. This is a personal app: strangers must not fill the database.
+    "MAX_ACCOUNTS": "5"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ofogh-sync", "database_id": "2e5af1cb-ec02-4367-b663-79a28f15ba24", "migrations_dir": "migrations" }
+  ]
+}

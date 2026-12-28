@@ -1,0 +1,39 @@
+/* What the page is before the app has drawn anything, and the few things only CSS can say. */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: #eaf1f7;
+}
+html[data-theme='dark'],
+html[data-theme='dark'] body {
+  background: #0b1222;
+}
+body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+#root {
+  display: flex;
+  flex: 1;
+  height: 100%;
+}
+/* Only for people who move with the keyboard; a field shows its focus with its border. */
+:focus-visible {
+  outline: 2.5px solid #3e72b8;
+  outline-offset: 2px;
+}
+html[data-theme='dark'] :focus-visible {
+  outline-color: #8fb8f0;
+}
+input:focus-visible,
+textarea:focus-visible,
+[role='dialog']:focus-visible {
+  outline: none;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(120, 140, 170, 0.45) transparent;
+}

@@ -1,0 +1,13 @@
+{
+  // The site on Cloudflare: the built app (`dist/`) and its /api, which passes on to ofogh-sync.
+  "name": "ofogh",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "../../dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "services": [{ "binding": "SYNC", "service": "ofogh-sync" }]
+}
